@@ -117,3 +117,17 @@
 .battleship-grid .miss-cell {
   color: #64748b;
 }
+
+/* APS portfolio card */
+.art-aps{background:linear-gradient(135deg,#e8edf5,#dce5f2)}
+.aps-preview{width:78%;max-width:330px;min-height:112px;padding:13px 15px;border:1px solid #dce3ee;border-radius:12px;background:#fff;box-shadow:0 12px 28px #263b6518;color:#273650}
+.aps-preview-top{display:flex;align-items:center;gap:9px;padding-bottom:9px;border-bottom:1px solid #e8edf3}
+.aps-preview-top span{display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#e8efff;color:#4565d8;font-size:10px;font-weight:800}
+.aps-preview-top i{font-style:normal;font-size:7px;font-weight:800;letter-spacing:.08em;color:#738098}
+.aps-preview-body{padding-top:10px;display:grid;grid-template-columns:29px 1fr;column-gap:9px;align-items:center}
+.aps-preview-icon{grid-row:span 2;display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#e8f4ef;color:#32846a;font-size:18px}
+.aps-preview-body b{font-size:9px}
+.aps-preview-body>span{font-size:7px;color:#78849a;margin-top:3px}
+.aps-progress{grid-column:2;height:4px;margin-top:9px;border-radius:5px;background:#edf0f5;overflow:hidden}
+.aps-progress i{display:block;width:68%;height:100%;border-radius:5px;background:#6c8cdb}
+@media(min-width:741px){.projects-grid:has(.project-card-aps){grid-template-columns:repeat(2,minmax(0,1fr))}}
