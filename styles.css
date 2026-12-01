@@ -148,3 +148,12 @@
 .waldo-scene span{position:absolute;left:48%;top:8px;color:#fff;background:#536dfe;border-radius:50%;width:20px;height:20px;display:grid;place-items:center;font-size:12px;font-weight:800}
 .waldo-preview>small{font-size:7px;letter-spacing:.14em;color:#78849a;font-weight:800}
 .project-status{margin:12px 0 0;padding:9px 11px;border-left:2px solid #aeb9ce;background:#f5f6f9;color:#65718a;font-size:10px;line-height:1.55}
+
+
+/* Small usability and accessibility refinements */
+:where(a, button):focus-visible{outline:3px solid #536dfe;outline-offset:3px;border-radius:6px}
+#nav a{transition:color .18s ease,background .18s ease}
+#nav a:hover,#nav a.active{color:var(--blue)}
+.project-link:hover{color:#243fc4}
+.project-status{border-radius:0 7px 7px 0}
+@media(max-width:740px){.project-content{padding:20px}.project-index{line-height:1.6}}
