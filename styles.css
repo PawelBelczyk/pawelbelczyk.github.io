@@ -131,3 +131,20 @@
 .aps-progress{grid-column:2;height:4px;margin-top:9px;border-radius:5px;background:#edf0f5;overflow:hidden}
 .aps-progress i{display:block;width:68%;height:100%;border-radius:5px;background:#6c8cdb}
 @media(min-width:741px){.projects-grid:has(.project-card-aps){grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Waldo portfolio card */
+.art-waldo{display:flex;align-items:center;justify-content:center;position:relative;background:#e9edf4}
+.waldo-preview{width:76%;max-width:320px;padding:13px 15px;border:1px solid #dce3ee;border-radius:12px;background:#fff;box-shadow:0 12px 28px #263b6518;color:#273650}
+.waldo-preview-top{display:flex;align-items:center;gap:8px;padding-bottom:9px;border-bottom:1px solid #e8edf3}
+.waldo-preview-top span{display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#edf1fa;color:#4d638f;font-weight:800}
+.waldo-preview-top b{font-size:9px;letter-spacing:.08em}
+.waldo-scene{height:55px;margin:10px 0 7px;position:relative;overflow:hidden;border-radius:7px;background:linear-gradient(135deg,#dce5dc,#e9e1d5)}
+.waldo-scene i{position:absolute;width:13px;height:23px;border-radius:6px 6px 3px 3px;background:#8b9b8a;bottom:6px}
+.waldo-scene i:nth-child(1){left:16%;height:28px;background:#b8a28a}
+.waldo-scene i:nth-child(2){left:37%;height:20px;background:#8795a7}
+.waldo-scene i:nth-child(3){left:62%;height:31px;background:#9d8d79}
+.waldo-scene i:nth-child(4){left:81%;height:24px;background:#829b91}
+.waldo-scene span{position:absolute;left:48%;top:8px;color:#fff;background:#536dfe;border-radius:50%;width:20px;height:20px;display:grid;place-items:center;font-size:12px;font-weight:800}
+.waldo-preview>small{font-size:7px;letter-spacing:.14em;color:#78849a;font-weight:800}
+.project-status{margin:12px 0 0;padding:9px 11px;border-left:2px solid #aeb9ce;background:#f5f6f9;color:#65718a;font-size:10px;line-height:1.55}
