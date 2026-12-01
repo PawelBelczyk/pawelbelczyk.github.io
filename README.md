@@ -1,8 +1,10 @@
-# Paweł Belczyk — Portfolio
+# Paweł Belczyk — Farmacja × Technologia
 
-Personalna strona internetowa prezentująca moje doświadczenie zawodowe w farmacji, rozwój w kierunku programowania oraz wybrane projekty.
+> **Farmaceuta i kierownik apteki rozwijający kompetencje programistyczne.** Łączę doświadczenie w ochronie zdrowia z nauką tworzenia aplikacji webowych.
 
-**Strona:** [pawelbelczyk.github.io](https://pawelbelczyk.github.io/)
+🌐 **[Odwiedź moje portfolio: pawelbelczyk.github.io](https://pawelbelczyk.github.io/)**
+
+Portfolio prezentuje moje doświadczenie zawodowe w farmacji, rozwój w kierunku programowania oraz wybrane projekty.
 
 ## Technologie
 
